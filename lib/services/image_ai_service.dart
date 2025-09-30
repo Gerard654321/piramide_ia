@@ -3,7 +3,7 @@ import 'dart:typed_data';
 import 'package:http/http.dart' as http;
 
 class ImageAIService {
-  static const String _apiKey = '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';
+  static const String _apiKey = '';
   static const String _endpoint =
       'https://api-inference.huggingface.co/models/black-forest-labs/FLUX.1-schnell';
 
