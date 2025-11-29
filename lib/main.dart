@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
-import 'screens/home_page.dart';
+import 'screens/splash_screen.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
-  runApp(const HoloApp());
+  runApp(const NeuraApp());
 }
 
-class HoloApp extends StatelessWidget {
-  const HoloApp({super.key});
+class NeuraApp extends StatelessWidget {
+  const NeuraApp({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -18,7 +18,7 @@ class HoloApp extends StatelessWidget {
           scaffoldBackgroundColor: Colors.black
       ),
       debugShowCheckedModeBanner: false,
-      home: const HomePage(),
+      home: const SplashScreen(),
     );
   }
 }
